@@ -1,0 +1,443 @@
+@font-face {
+    font-family: NeueMachina;
+    src: url(./text-style/NeueMachina-Regular.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: NeueMachina;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    width: 100%;
+    padding: 10px 20px;
+}
+
+nav .list-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.list-nav img {
+    width: 100px;
+}
+
+nav .list-nav ul {
+    display: flex;
+    justify-content: flex-start; 
+    gap: 20px;
+    align-items: center;
+}
+
+nav .list-nav ul li {
+    list-style: none;
+}
+
+nav .btn-sign-log {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end; 
+    width: 50%;
+    gap: 20px;
+}
+
+nav .btn-sign-log #signin {
+    border: none;
+    background-color: transparent;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+nav .btn-sign-log #login {
+    border: none;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 22px;
+    cursor: pointer; 
+}
+
+nav .btn-sign-log i {
+    display: none;
+    cursor: pointer;
+}
+
+#section1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    padding: 40px 20px;
+}
+
+#section1 .main-box1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+#section1 .main-box1 h1 {
+    font-size: 2em;
+    text-align: center;
+}
+
+#section1 .main-box1 p {
+    font-size: 0.86em;
+    text-align: center;
+}
+
+#section1 .main-box1 .input-box {
+    padding: 10px 20px;
+    background-color: rgb(247, 244, 244);
+    width: 80%;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#section1 .main-box1 .input-box p input {
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+#section1 .main-box1 .input-box .another-input-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#section1 .main-box1 .input-box .another-input-box span {
+    font-size: 0.65em;
+}
+
+#section1 .main-box1 .input-box .another-input-box #icon-search {
+    background-color: rgb(220, 101, 141);
+    padding: 10px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+}
+
+#section1 .main-box1 .seven-trending-buttons {
+    display: flex; 
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+#section1 .main-box1 .seven-trending-buttons button {
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+#section1 .main-box1 .seven-trending-buttons button:nth-child(1) {
+    color: gray;
+}
+
+#section1 .main-box1 .seven-trending-buttons button:hover {
+    background-color: transparent;
+}
+
+.section2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    flex-wrap: wrap; 
+    gap: 10px;
+}
+
+.section2 .ninefeaturedbutton {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.section2 .ninefeaturedbutton button {
+    background-color: transparent;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.section2 .ninefeaturedbutton i {
+    display: none;
+}
+
+.section2 .popularbutton button,
+.section2 .filterbutton button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid grey;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.cards {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0 40px;
+}
+
+.cards > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cards .image img,
+.cards .video video {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.cards .desc {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cards .desc img {
+    width: 20px;
+    border-radius: 50%;
+}
+
+.cards .desc button {
+    background-color: gray;
+    border: none;
+    padding: 2px 5px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+}
+
+.cards .desc .see-dil i {
+    color: gray;
+}
+
+.cards .desc .see-dil i span {
+    color: black;
+}
+
+.btn-sign {
+    width: 100%;
+    height: 300px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-sign button {
+    padding: 10px 20px;
+    border: 1px solid gray; 
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.scroller {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 20px 0;
+}
+
+.scroller .image-logo {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    width: max-content;
+    animation: scroll 10s linear infinite;
+}
+
+.scroller .image-logo img {
+    height: 50px;
+    flex-shrink: 0;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+#footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 30px 50px;
+    flex-wrap: wrap; 
+    gap: 20px;
+}
+
+#footer .footer-list {
+    display: flex;
+    justify-content: center;
+}
+
+#footer .footer-list ul {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 20px;
+    font-weight: 700;
+}
+
+#footer .footer-list ul li {
+    list-style: none;
+}
+
+#footer img {
+    width: 100px;
+}
+
+#footer .icon-social {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#footer .icon-social i {
+    font-size: 30px;
+}
+
+
+#bottom-part {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; 
+    color: gray;
+    padding-bottom: 20px;
+}
+
+#bottom-part .left-side-bottom-part,
+#bottom-part .right-side-bottom-part {
+    display: flex;
+    gap: 10px;
+    padding-bottom: 30px;
+}
+@media (max-width: 768px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 20px;
+    }
+
+    .section2 {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    #bottom-part {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    nav .list-nav ul li {
+        display: none;
+    }
+
+    nav .btn-sign-log i {
+        display: block;
+        font-size: 30px;
+    }
+
+    nav .btn-sign-log #login,
+    nav .btn-sign-log #signin {
+        display: none;
+    }
+
+    #section1 {
+        font-size: 18px;
+        padding: 20px 10px;
+    }
+
+    #section1 .main-box1 h1 {
+        font-size: 5vmax;
+    }
+
+    #section1 .main-box1 p {
+        font-size: 2vh;
+    }
+
+    #section1 .main-box1 .input-box {
+        width: 100%;
+    }
+
+    #section1 .main-box1 .seven-trending-buttons {
+        padding: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .section2 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .section2 .ninefeaturedbutton {
+        overflow-x: auto; 
+        flex-wrap: nowrap;
+        width: 100%;
+        padding-bottom: 5px;
+    }
+    .cards {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+
+    .btn-sign {
+        height: 200px;
+    }
+
+    #footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    #bottom-part {
+        flex-direction: column;
+        align-items: center;
+    }
+}
